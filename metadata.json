@@ -1,5 +1,5 @@
 {
-  "name": "Vocalis AI TTS",
+  "name": "فوكاليز",
   "description": "Premium Text-to-Speech Engine with unlimited text support, multi-language, realistic emotions, and downloadable formats.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
